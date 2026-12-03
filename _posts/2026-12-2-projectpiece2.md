@@ -55,4 +55,4 @@ My main tip to my past self would be that for some weird reason, if the sensor, 
 My second tip would be to consider earlier which parts of the decorative sewing will be easier/harder to complete after attaching components. I worked by color, moving on to white, then black, once I was done with blue, but by the time I got to the center grating, I had already attached the board on the opposite side, making it distinctly trickier to sew that part. 
 
 ### Citations
-I adapted code found on (this website)[https://github.com/marcelolarios/R2D2-Sound-Generator/blob/main/r2d2_sound_generator.ino]. The code was written by Marcelo Larios.
+I adapted code found on [this website](https://github.com/marcelolarios/R2D2-Sound-Generator/blob/main/r2d2_sound_generator.ino). The code was written by Marcelo Larios.
