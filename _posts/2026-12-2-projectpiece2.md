@@ -34,7 +34,7 @@ Below is my "paper" protoype. This is slightly different than the version that I
 ### Alligator Clip Prototype
 Below is my working prototype made with alligator clips. My apologies for the extremely unhelpful background, I had a better photo of my original prototype, but forget to take a nice picture once I'd had to separate the buzzer's ground connection.
 
-![Omnidroid Alligator Clip Prototype](https://ferguson628.github.io/assets/img/r2d2alligator.jpeg)
+![R2-D2 Alligator Clip Prototype](https://ferguson628.github.io/assets/img/r2d2alligator.jpeg)
 
 ### Progress Pictures
 Here are some pictures of R2-D2 during the process:
@@ -50,4 +50,5 @@ Though I still need to sew on some snaps to be able to attach him to my shirt, h
 ![R2-D2 Final 2](https://ferguson628.github.io/assets/img/r2d2final2.jpeg)
 
 ### Tips to my past self
-By biggest tip to my past self would be to consider that pipe cleaners are made of wire! So they are conductive! I only considered this and the problems that might cause after having made the piece with the blue LED coming out of the head from pipe cleaner and hot glued it inside the head. My second tip is that though it does work as insulation, covering a pipe cleaner in hot glue is maybe not the most attractive solution. 
+My main tip to my past self would be that for some weird reason, if the sensor, buzzer, and LED all share a ground connection before the switch, then the components will continue to do their thing even when the switch is off! And they have no obvious connection to ground! But if the buzzer joins the ground connection after the switch, then everything works as intended. But it must be the buzzer specifically that is separated or the weird behavior continues. I don't know why that was happening, but that's the way to fix it I found through trail and error!
+My second tip would be to consider earlier which parts of the decorative sewing will be easier/harder to complete after attaching components. I worked by color, moving on to white, then black, once I was done with blue, but by the time I got to the center grating, I had already attached the board on the opposite side, making it distinctly trickier to sew that part. 
