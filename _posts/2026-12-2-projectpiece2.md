@@ -27,7 +27,7 @@ My second final project piece is an R2-D2 shirt patch (from *Star Wars* (1977)) 
 - 1 Lilypad ProtoSnap Plus Board
 
 ### Paper Prototype
-Below is my "paper" protoype. This is slightly different than the version that I originally pitch in a few minor ways: (1) The buzzer no longer shares a ground connection with the LED and sensor; (2) The image has been mirrored to show the view from the back; and (3) the buzzer is connected to A4 rather than A5.
+Below is my "paper" protoype. This is slightly different than the version that I originally pitched in a few minor ways: (1) The buzzer no longer shares a ground connection with the LED and sensor; (2) The image has been mirrored to show the view from the back; and (3) the buzzer is connected to A4 rather than A5.
 
 ![R2-D2 Paper Prototype](https://ferguson628.github.io/assets/img/r2d2paper.jpg)
 
@@ -51,4 +51,5 @@ Though I still need to sew on some snaps to be able to attach him to my shirt, h
 
 ### Tips to my past self
 My main tip to my past self would be that for some weird reason, if the sensor, buzzer, and LED all share a ground connection before the switch, then the components will continue to do their thing even when the switch is off! And they have no obvious connection to ground! But if the buzzer joins the ground connection after the switch, then everything works as intended. But it must be the buzzer specifically that is separated or the weird behavior continues. I don't know why that was happening, but that's the way to fix it I found through trail and error!
+
 My second tip would be to consider earlier which parts of the decorative sewing will be easier/harder to complete after attaching components. I worked by color, moving on to white, then black, once I was done with blue, but by the time I got to the center grating, I had already attached the board on the opposite side, making it distinctly trickier to sew that part. 
