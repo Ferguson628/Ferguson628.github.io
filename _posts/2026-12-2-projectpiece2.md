@@ -53,3 +53,6 @@ Though I still need to sew on some snaps to be able to attach him to my shirt, h
 My main tip to my past self would be that for some weird reason, if the sensor, buzzer, and LED all share a ground connection before the switch, then the components will continue to do their thing even when the switch is off! And they have no obvious connection to ground! But if the buzzer joins the ground connection after the switch, then everything works as intended. But it must be the buzzer specifically that is separated or the weird behavior continues. I don't know why that was happening, but that's the way to fix it I found through trail and error!
 
 My second tip would be to consider earlier which parts of the decorative sewing will be easier/harder to complete after attaching components. I worked by color, moving on to white, then black, once I was done with blue, but by the time I got to the center grating, I had already attached the board on the opposite side, making it distinctly trickier to sew that part. 
+
+### Citations
+I adapted code found on (this website)[https://github.com/marcelolarios/R2D2-Sound-Generator/blob/main/r2d2_sound_generator.ino]. The code was written by Marcelo Larios.
