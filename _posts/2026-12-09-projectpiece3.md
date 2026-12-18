@@ -26,7 +26,7 @@ My last final project piece is WALL·E (from *WALL·E* (2008)) made of fabric an
 ### Paper Prototype
 Below is my "paper" protoype. It is the same as my paper prototype I submitted, which was different from the original pitch in that there were two seperate identical circuits, each with 4 LEDs and one battery.
 
-![WALL·E Paper Prototype](https://ferguson628.github.io/assets/img/wallepaper.jpg)
+![WALL·E Paper Prototype](https://ferguson628.github.io/assets/img/wallepaper.jpeg)
 
 ### Alligator Clip Prototype
 Below is my working prototype made with alligator clips. My design has essentially two identical copies of this circuit in it. 
