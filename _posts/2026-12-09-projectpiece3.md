@@ -9,7 +9,7 @@ author: M Ferguson
 ---
 
 ## Piece #3: WALL·E
-My last final project piece is WALL·E (from *WALL·E* (2008)) made of fabric and sewn onto my jean shorts with a homemade button, two batteries, and 8 white LEDs. When the the button in WALL·E's hand is pressed, the LEDs light up in the shape of a heart. This is the last of the three movie robots I've now made; the first was the Omnidroid from *The Incredibles* (2005) and the second was R2-D2 from *Star Wars* (1977).
+The last of my final project pieces is WALL·E (from *WALL·E* (2008)) made of fabric and sewn onto my jean shorts with a homemade button, two batteries, and 8 white LEDs. When the the button in WALL·E's hand is pressed, the LEDs light up in the shape of a heart. This is the last of the three movie robots I've now made; the first was the Omnidroid from *The Incredibles* (2005) and the second was R2-D2 from *Star Wars* (1977).
 
 ### Materials list
 - Denim shorts
@@ -24,7 +24,7 @@ My last final project piece is WALL·E (from *WALL·E* (2008)) made of fabric an
 - Also used: sewing machine, heat erase pen, sewing needles, pins, iron
 
 ### Paper Prototype
-Below is my "paper" protoype. It is the same as my paper prototype I submitted, which was different from the original pitch in that there were two seperate identical circuits, each with 4 LEDs and one battery.
+Below is my paper protoype. It is the same as the earlier paper prototype I submitted, which was only different from the original pitch in that there were two seperate identical circuits, each with 4 LEDs and one battery, rather than one combined circuit.
 
 ![WALL·E Paper Prototype](https://ferguson628.github.io/assets/img/wallepaper.jpeg)
 
