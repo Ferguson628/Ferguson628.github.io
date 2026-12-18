@@ -31,20 +31,19 @@ Below is my "paper" protoype. It is the same as my paper prototype I submitted, 
 ### Alligator Clip Prototype
 Below is my working prototype made with alligator clips. My design has essentially two identical copies of this circuit in it. 
 
-![WALL·E Alligator Clip Prototype](https://ferguson628.github.io/assets/img/wallealligator.jpeg)
+![WALL·E Alligator Clip Prototype 1](https://ferguson628.github.io/assets/img/wallealligator1.jpeg)
+![WALL·E Alligator Clip Prototype 2](https://ferguson628.github.io/assets/img/wallealligator2.jpeg)
 
 ### Progress Pictures
 Here are some pictures of WALL·E during the process:
 
-![WALL·E Progress 1](https://ferguson628.github.io/assets/img/walleprocesspic1.jpeg)
-![WALL·E Progress 2](https://ferguson628.github.io/assets/img/walleprocesspic2.jpeg)
-![WALL·E Progress 3](https://ferguson628.github.io/assets/img/walleprocesspic3.jpeg)
+![WALL·E Process 1](https://ferguson628.github.io/assets/img/walleprocess1.jpeg)
+![WALL·E Process 2](https://ferguson628.github.io/assets/img/walleprocess2.jpeg)
 
 ### Final Result
-Though I still need to sew on some snaps to be able to attach him to my shirt, here is essentially the final product!
+Here is the final result!
 
 ![WALL·E Final 1](https://ferguson628.github.io/assets/img/wallefinal1.jpeg)
-![WALL·E Final 2](https://ferguson628.github.io/assets/img/wallefinal2.jpeg)
 
 ### Tips to my past self
 My first hint for my past self would be to focus on sewing the circuitry elements before spending the time necessary to make the paper pattern pieces, cut fabric, and work on decorative embroidery. I spent a number of hours embroidering and cutting paper patter pieces then fabric pieces before realizing that much more urgently I needed to have my circuit working before class the next day. Sewing the conductive thread into the denim took longer than I expected so it made for a late night. 
