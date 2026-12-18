@@ -39,9 +39,8 @@ Below is my working prototype made with alligator clips. My apologies for the ex
 ### Progress Pictures
 Here are some pictures of R2-D2 during the process:
 
-![R2-D2 Progress 1](https://ferguson628.github.io/assets/img/r2d2processpic1.jpeg)
-![R2-D2 Progress 2](https://ferguson628.github.io/assets/img/r2d2processpic2.jpeg)
-![R2-D2 Progress 3](https://ferguson628.github.io/assets/img/r2d2processpic3.jpeg)
+![R2-D2 Progress 1](https://ferguson628.github.io/assets/img/r2d2progress1.jpeg)
+![R2-D2 Progress 2](https://ferguson628.github.io/assets/img/r2d2progress2.jpeg)
 
 ### Final Result
 Though I still need to sew on some snaps to be able to attach him to my shirt, here is essentially the final product!
