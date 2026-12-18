@@ -43,10 +43,13 @@ Here are some pictures of R2-D2 during the process:
 ![R2-D2 Progress 2](https://ferguson628.github.io/assets/img/r2d2progress2.jpeg)
 
 ### Final Result
-Though I still need to sew on some snaps to be able to attach him to my shirt, here is essentially the final product!
+Though the snaps I sewed on to be able to attach him to my shirt are not pictured, here is essentially the final product!
 
 ![R2-D2 Final 1](https://ferguson628.github.io/assets/img/r2d2final1.jpeg)
 ![R2-D2 Final 2](https://ferguson628.github.io/assets/img/r2d2final2.jpeg)
+
+And here he is on my shirt:
+![R2-D2 Final 3](https://ferguson628.github.io/assets/img/r2d2final3.jpg)
 
 ### Tips to my past self
 My main tip to my past self would be that for some weird reason, if the sensor, buzzer, and LED all share a ground connection before the switch, then the components will continue to do their thing even when the switch is off! And they have no obvious connection to ground! But if the buzzer joins the ground connection after the switch, then everything works as intended. But it must be the buzzer specifically that is separated or the weird behavior continues. I don't know why that was happening, but that's the way to fix it I found through trail and error!
