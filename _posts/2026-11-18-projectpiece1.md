@@ -23,7 +23,7 @@ My first final project piece will be a 3D Omnidroid (from *The Incredibles* (200
 - 1 red LED
 - 1 blue LED
 - 1 button
-- ~21 black pipe cleaners
+- 21 black pipe cleaners
 - Black acrylic paint
 - Black Sharpie marker
 - (Sewing pins – used extensively in the process, though not the final product)
@@ -53,4 +53,6 @@ Though I still need to make/attach a couple more pipe cleaner legs, here is esse
 ![Omnidroid Final 2](https://ferguson628.github.io/assets/img/omnidroidfinal2.jpeg)
 
 ### Tips to my past self
-By biggest tip to my past self would be to consider that pipe cleaners are made of wire! So they are conductive! I only considered this and the problems that might cause after having made the piece with the blue LED coming out of the head from pipe cleaner and hot glued it inside the head. My second tip is that though it does work as insulation, covering a pipe cleaner in hot glue is maybe not the most attractive solution. 
+By biggest tip to my past self would be to consider that pipe cleaners are made of wire! So they are conductive! I only considered this and the problems that might cause after having made the piece coming out of the head which has blue LED out of pipe cleaner and hot glued it inside the head. 
+
+My second tip is that though it does work as insulation, covering a pipe cleaner in hot glue is maybe not the most attractive solution... 
