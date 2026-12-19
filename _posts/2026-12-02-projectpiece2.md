@@ -9,7 +9,7 @@ author: M Ferguson
 ---
 
 ## Piece #2: R2-D2
-My second final project piece is an R2-D2 shirt patch (from *Star Wars* (1977)) with a switch, a light sensor, an RGB LED, and a buzzer. When the switch is on and it becomes dark, the LED lights up and buzzer makes random R2-D2 style sounds. This is the second of three movie robots I will make; the first was the Omnidroid from *The Incredibles* (2005).
+My second final project piece is an R2-D2 shirt patch (from *Star Wars* (1977)) with a switch, a light sensor, an RGB LED, and a buzzer. When the switch is on and it becomes dark, the LED lights up and buzzer makes random R2-D2 style sounds. This is the second of three movie robots I will make; the first was the [Omnidriod](https://ferguson628.github.io/2026-11-18-projectpiece1/) from *The Incredibles* (2005).
 
 ### Materials list
 - Fusible fleece
