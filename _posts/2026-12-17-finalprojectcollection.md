@@ -14,7 +14,7 @@ I was excited to use the alliteration above, but more specifically than "machine
 ### The pitch:
 My most complicated piece is a removable R2-D2 shirt patch with a switch, light sensor, RBG LED, and buzzer. When it gets dark, his LED flashes red and blue and he makes noises.
 My simplist piece is a 3D Omnidroid with a switch, button, and LEDs. When switched on, the red LED lights up, and while the button is pressed, so does the blue.
-Last but not least, I made a WALL-E patch with a homemade switch built into their hand. When the hand is held, the LEDs light up in a heart in the stars above their head.
+Last but not least, I made a WALL·E patch with a homemade switch built into their hand. When the hand is held, the LEDs light up in a heart in the stars above their head.
 
 Here is a one-page summary of my project pieces and their prototypes: 
 ![Project Summary Handout](https://ferguson628.github.io/assets/img/etextilesfinalhandout.jpg)
@@ -27,7 +27,7 @@ I really loved the way this class integrated a variety of my interests, from Ard
 
 [R2-D2](https://ferguson628.github.io/2026-12-02-projectpiece2/)
 
-[WALL-E](https://ferguson628.github.io/2026-12-09-projectpiece3/)
+[WALL·E](https://ferguson628.github.io/2026-12-09-projectpiece3/)
 
 ### Citations
 I adapted code found on [this website](https://github.com/marcelolarios/R2D2-Sound-Generator/blob/main/r2d2_sound_generator.ino) to make R2-D2's sounds. The code was written by Marcelo Larios.
