@@ -17,7 +17,7 @@ My simplist piece is a 3D Omnidroid with a switch, button, and LEDs. When switch
 Last but not least, I made a WALL·E patch with a homemade switch built into their hand. When the hand is held, the LEDs light up in a heart in the stars above their head.
 
 Here is a one-page summary of my project pieces and their prototypes: 
-![Project Summary Handout](https://ferguson628.github.io/assets/img/etextilesfinalhandout.jpg)
+![Project Summary Handout](https://ferguson628.github.io/assets/img/FinalProjectHandout.jpeg)
 
 ### Main take-away from the class
 I really loved the way this class integrated a variety of my interests, from Arduino to sewing. I think I learned most about how my ADHD works – where I have consistently always struggled to work on assignments before they were due, working on projects for this class were among the first times I found myself working on things before I had to, and even submitting homework early! Really showed me the power of working on things I really am excited about (not just that I care about, which is most things, or find interesting, which is also a lot of things). 
