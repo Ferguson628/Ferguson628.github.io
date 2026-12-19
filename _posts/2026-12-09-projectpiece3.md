@@ -44,10 +44,12 @@ Here are some pictures of WALL·E during the process:
 Here is the final result!
 
 ![WALL·E Final 1](https://ferguson628.github.io/assets/img/wallefinal1.jpeg)
+![WALL·E Final 2](https://ferguson628.github.io/assets/img/wallefinal2.jpeg)
+![WALL·E Final 3](https://ferguson628.github.io/assets/img/wallefinal3.jpeg)
 
 ### Tips to my past self
-My first hint for my past self would be to focus on sewing the circuitry elements before spending the time necessary to make the paper pattern pieces, cut fabric, and work on decorative embroidery. I spent a number of hours embroidering and cutting paper patter pieces then fabric pieces before realizing that much more urgently I needed to have my circuit working before class the next day. Sewing the conductive thread into the denim took longer than I expected so it made for a late night. 
+My first hint for my past self would be to focus on sewing the circuitry elements before spending the time necessary to make the paper pattern pieces, cut fabric, and work on the decorative embroidery. I spent a number of hours embroidering, cutting paper patter pieces, then fabric pieces, before realizing that much more urgently I needed to have my circuit working before class the next day. Sewing the conductive thread into the denim took longer than I expected so it made for a late night. 
 
-My other tip to my past self would be not to spend so much time doing blanket stitches or sewing on other fabric pieces by hand when I could've used the sewing machine for those as well as the 3 spots I did use it for. I saved so much time once I did that for the eyes and wheels. 
+My other tip to my past self would be not to spend so much time doing blanket stitches or sewing on other fabric pieces by hand when I could've used the sewing machine for those spots, as well as the 3 places I did use it for. I saved so much time once I did that for the eyes and wheels. 
 
-I have one extra tip to myself – make sure the heat-erase pen fully erases from the darker fabric before tracing everything out using it!!!
+I actually have one extra piece of wisdom for my past self: Make sure the heat-erase pen fully erases from the darker fabric before tracing everything out using it to mark out every trace!!! Oh well. 
