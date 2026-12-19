@@ -14,5 +14,3 @@ Project Collection:
 
 Circuit sketches:
 ![Slide 2](https://ferguson628.github.io/assets/img/slide2.jpg) 
-
-~rough draft of my 1 minute Project Pitch Presentation/words~
